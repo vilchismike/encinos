@@ -12,5 +12,12 @@
     "concepto": "Rafa le lleva dinero al Arqui para pagar revolvedora que compro",
     "monto": 22000,
     "cat": "Herramientas/Equipo"
+  },
+  {
+    "id": 3,
+    "fecha": "2026-12-08",
+    "concepto": "RAFA Le entrego al Arqui atras de Sams",
+    "monto": 10000,
+    "cat": "Materiales"
   }
 ]

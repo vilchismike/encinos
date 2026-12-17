@@ -33,5 +33,12 @@
     "concepto": "raf le lleva dinero a santa rita al Arqui",
     "monto": 10000,
     "cat": "Materiales"
+  },
+  {
+    "id": 6,
+    "fecha": "2026-12-16",
+    "concepto": "Pago Merc.Cons. Tarjeta credito Osiris - $175,000.00 - y el resto Rafa lo pago",
+    "monto": 179845.34,
+    "cat": "Materiales"
   }
 ]

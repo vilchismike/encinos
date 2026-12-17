@@ -26,5 +26,12 @@
     "concepto": "Rafa le lleva dinero al arqui",
     "monto": 20000,
     "cat": "Mano de obra"
+  },
+  {
+    "id": 5,
+    "fecha": "2026-12-14",
+    "concepto": "raf le lleva dinero a santa rita al Arqui",
+    "monto": 10000,
+    "cat": "Materiales"
   }
 ]

@@ -5,5 +5,12 @@
     "concepto": "Dinero para arrancar la obra",
     "monto": 20000,
     "cat": "Materiales"
+  },
+  {
+    "id": 2,
+    "fecha": "2026-12-07",
+    "concepto": "Rafa le lleva dinero al Arqui para pagar revolvedora que compro",
+    "monto": 22000,
+    "cat": "Herramientas/Equipo"
   }
 ]

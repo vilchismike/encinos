@@ -4,41 +4,47 @@
     "fecha": "2026-12-07",
     "concepto": "Dinero para arrancar la obra",
     "monto": 20000,
-    "cat": "Materiales"
+    "cat": "Materiales",
+    "editing": false
   },
   {
     "id": 2,
     "fecha": "2026-12-07",
     "concepto": "Rafa le lleva dinero al Arqui para pagar revolvedora que compro",
     "monto": 22000,
-    "cat": "Herramientas/Equipo"
+    "cat": "Herramientas/Equipo",
+    "editing": false
   },
   {
     "id": 3,
     "fecha": "2026-12-08",
     "concepto": "RAFA Le entrego al Arqui atras de Sams",
     "monto": 10000,
-    "cat": "Materiales"
+    "cat": "Materiales",
+    "editing": false
   },
   {
     "id": 4,
     "fecha": "2026-12-12",
     "concepto": "Rafa le lleva dinero al arqui",
     "monto": 20000,
-    "cat": "Mano de obra"
+    "cat": "Mano de obra",
+    "editing": false
   },
   {
     "id": 5,
     "fecha": "2026-12-14",
     "concepto": "raf le lleva dinero a santa rita al Arqui",
     "monto": 10000,
-    "cat": "Materiales"
+    "cat": "Materiales",
+    "editing": false
   },
   {
     "id": 6,
     "fecha": "2026-12-16",
     "concepto": "Pago Merc.Cons. Tarjeta credito Osiris - $175,000.00 - y el resto Rafa lo pago",
-    "monto": 179845.34,
-    "cat": "Materiales"
+    "monto": 184845.35,
+    "cat": "Materiales",
+    "editing": false
   }
 ]

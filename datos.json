@@ -53,5 +53,12 @@
     "concepto": "Rafa le lleva dinero al Arqui",
     "monto": 20000,
     "cat": "Mano de obra"
+  },
+  {
+    "id": 8,
+    "fecha": "2026-12-21",
+    "concepto": "Rafa le sube dinero a encinos al arqui",
+    "monto": 20000,
+    "cat": "Materiales"
   }
 ]

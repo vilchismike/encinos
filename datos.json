@@ -46,5 +46,12 @@
     "monto": 184845.35,
     "cat": "Materiales",
     "editing": false
+  },
+  {
+    "id": 7,
+    "fecha": "2026-12-19",
+    "concepto": "Rafa le lleva dinero al Arqui",
+    "monto": 20000,
+    "cat": "Mano de obra"
   }
 ]

@@ -67,5 +67,12 @@
     "concepto": "Le hago retiros sin tarjeta para proyecto de ENCINOS para pagar BLOCK",
     "monto": 22000,
     "cat": "Materiales"
+  },
+  {
+    "id": 10,
+    "fecha": "2026-12-26",
+    "concepto": "RAFA LE LLEVA DINERO A VILLAS PARAISO AL ARQUI",
+    "monto": 20000,
+    "cat": "Mano de obra"
   }
 ]
